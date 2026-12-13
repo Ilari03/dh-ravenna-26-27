@@ -44,14 +44,14 @@ This repository contains the lesson files for the course, alongside support mate
 | 10 ✅ | Working w/ Text | Analysis, Encoding, Transcription | Text tools | 03/12 |
 | 11 ✅ | Maps & Space | GIS, Geocoding | Mapping tools | 04/12 |
 | 12 ✅ | Collections & Prototyping | Collections as data, Interface, Minimal computing | Collection tools | 10/12 |
-| 13 | Using Templates | How to work with templates | GitHub, Markdown, CSV, config files | 11/12 |
+| 13 ✅ | Using Templates | How to work with templates | GitHub, Markdown, CSV, config files | 11/12 |
 
 #### Part 4: Sharing
 
 | Lezione | Titolo | Teoria | Pratica | Data |
 | ------- | ------ | ------ | ------- | ---- |
-| 14 | Open Science | FAIR, CARE, PIDs, Sustainability | README, Zenodo | 14/12 |
-| 15 | Project Recap (online) | How everything fits together | Feedback, questions | 17/12 |
+| 14 | Open Science | FAIR, CARE, Zenodo, Sustainability | README, Zenodo | 14/12 |
+| 15 | Recap (online) | Recap, GenAI examples, VScode & other tools | Feedback, questions | 17/12 |
 
 ## GenAI Disclosure
 
