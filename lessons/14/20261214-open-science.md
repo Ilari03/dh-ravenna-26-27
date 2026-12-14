@@ -78,9 +78,9 @@ L'_Open Science_ è un insieme di movimenti e pratiche che mirano a rendere la c
 
 Tra i vari motivi a supporto abbiamo:
 
-* Garanzia di maggiore scientificità;
-* Appartenenza a tutti della conoscenza scientifica e dei suoi risultati;
-* Massimizzazione della possibilità per le singole persone per citazioni, collaborazioni e finanziamenti.
+- Garanzia di maggiore scientificità;
+- Appartenenza a tutti della conoscenza scientifica e dei suoi risultati;
+- Massimizzazione della possibilità per le singole persone per citazioni, collaborazioni e finanziamenti.
 
 ---
 
@@ -157,8 +157,8 @@ Esempio: <a href="https://doi.org/10.5281/zenodo.15037686" target="_blank">10.52
 
 Se il primo passo per (ri)utilizzare i dati è trovarli, il secondo è sapere come e a quali condizioni possono essere accessibili. I dati sono accessibili quando possono essere sempre recuperati online sia dalle macchine che dagli esseri umani:
 
-* Dietro appropriata autorizzazione (se necessaria);
-* Tramite un protocollo ben definito (es. HTTPS, RESTful API, ecc.).
+- Dietro appropriata autorizzazione (se necessaria);
+- Tramite un protocollo ben definito (es. HTTPS, RESTful API, ecc.).
 
 ⚠️ Se i dati non sono aperti, lo devono essere almeno i metadati.
 
@@ -172,8 +172,8 @@ Se il primo passo per (ri)utilizzare i dati è trovarli, il secondo è sapere co
 
 I dati di solito devono essere integrati con altri dati e devono essere interoperabili con applicazioni o flussi di lavoro, e questo è possibile se:
 
-* I (meta)dati sono azionabili dalle macchine;
-* I (meta)dati utilizzano standard condivisi per formati e contenuti;
+- I (meta)dati sono azionabili dalle macchine;
+- I (meta)dati utilizzano standard condivisi per formati e contenuti;
 
 I (meta)dati devono quindi essere sintatticamente analizzabili e semanticamente comprensibili dalle macchine (lezioni 05-07).
 
@@ -216,10 +216,10 @@ L’obiettivo è essere FAIR e CARE. I principi dovrebbero funzionare insieme.
 
 ### CARE Principles
 
-- _**C**ollective benefit_:  i dati dovrebbero andare a vantaggio delle comunità da cui provengono;
-- _**A**uthority to control_: le comunità decidono come vengono gestiti i dati che le riguardano;
-- _**R**esponsibility_: lavorare con i dati significa coltivare rapporti rispettosi con la loro fonte (comunità);
-- _**E**thics_: ridurre al minimo i danni, massimizzare i benefici, con il coinvolgimento della comunità.
+* _**C**ollective benefit_:  i dati dovrebbero andare a vantaggio delle comunità da cui provengono;
+* _**A**uthority to control_: le comunità decidono come vengono gestiti i dati che le riguardano;
+* _**R**esponsibility_: lavorare con i dati significa coltivare rapporti rispettosi con la loro fonte (comunità);
+* _**E**thics_: ridurre al minimo i danni, massimizzare i benefici, con il coinvolgimento della comunità.
 
 ---
 
@@ -536,7 +536,7 @@ until I was happy with it. I checked that everything still works
 after it and added it to the code in the repository. 
 ```
 
-This is a simple example of something you could use LLMs for. 
+Questo è un esempio semplice di come fare la documentazione per uso GenAI. 
 
 ---
 
