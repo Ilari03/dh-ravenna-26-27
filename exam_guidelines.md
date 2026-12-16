@@ -17,7 +17,7 @@ Per qualsiasi domanda, dubbio, ecc., scrivetemi all'indirizzo laurent.fintoni2@u
 
 ## <a id="1"></a>What is the exam? 
 
-Dovreste (in gruppo o individualmente) realizzare un prototipo che illustri la gestione dei dati relativi al patrimonio culturale, scegliendo uno dei tre ambiti/percorsi seguenti: mappe (visualizzazione), collezioni (documentazione) o testi (analisi). 
+Dovreste (in gruppo o individualmente) realizzare un prototipo che illustri la gestione dei dati relativi al patrimonio culturale, scegliendo uno dei tre percorsi seguenti: mappe (visualizzazione), collezioni (documentazione) o testi (analisi). 
 
 Questo prototipo vera presentato in un esame orale di circa 15 mins.
 
